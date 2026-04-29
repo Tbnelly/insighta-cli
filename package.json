@@ -1,0 +1,20 @@
+{
+  "name": "insighta-cli",
+  "version": "1.0.0",
+  "description": "CLI tool for Insighta Labs query engine",
+  "type": "commonjs",
+  "bin": {
+    "insighta": "./bin/insighta.js"
+  },
+  "scripts": {
+    "dev": "node bin/insighta.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5",
+    "open": "^8.4.2"
+  }
+}
